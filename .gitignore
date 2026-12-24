@@ -1,0 +1,9 @@
+# Build files
+/uqsynonym
+*.o
+
+# Editors
+.vscode/
+.idea/
+*.swp
+.DS_Store
