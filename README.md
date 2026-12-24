@@ -1,6 +1,6 @@
-# uqsynonym
+# Synonym finder
 
-A command line word finder in C: it lists the synonyms of a word and filters them by length or by pattern.
+A command line word finder in C: it lists the synonyms of a word and filters them by length or by pattern. The program is called `uqsynonym`.
 
 **Contents**
 
@@ -87,4 +87,4 @@ The `@ai` tags in the code describe how AI was used in the original coursework. 
 
 If you take this course, do your own work: copying from here is academic misconduct.
 
-Related projects: [uqmakelite](https://github.com/japatan/uqmakelite) and [uqllm](https://github.com/japatan/uqllm).
+Related projects: [mini-build-tool](https://github.com/japatan/mini-build-tool) and [llm-chat-server](https://github.com/japatan/llm-chat-server).
